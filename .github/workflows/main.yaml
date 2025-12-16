@@ -1,7 +1,7 @@
 name: "My GitHub Actions Workflow"
 on: [push]
 
- jobs:
+jobs:
   testing_github_actions_workflows:
     runs-on: ubuntu-latest
     steps:
